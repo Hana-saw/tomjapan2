@@ -1,0 +1,14 @@
+# Netlify 用設定（Next.js は自動検出され、OpenNext でデプロイされます）
+# 参考: Netlify サポート「404 の一般的な原因」ガイド（2025年7月）
+
+[build]
+  command = "npm run build"
+  # Publish directory は指定しない（Next.js 統合が .next と Functions を自動処理）
+
+# Next.js ルーティングを正しく動かすためプラグインを明示（404 対策）
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
+
+# リポジトリのルートがこのフォルダより上の場合、
+# Netlify の「Base directory」にこのフォルダ（例: tom-japan）を指定すること。
+# 指定しないとファイルがサブフォルダにあり 404 の原因になる。

@@ -1,0 +1,36 @@
+{
+  "categories": [
+    {
+      "id": "daily", "label": "日常生活", "emoji": "🏠", "color": "#FF6B35",
+      "items": [
+        {"id":1,"text":"ジップロックが片手で開けられない","votes":31,"status":"解決済み"},
+        {"id":2,"text":"ペットボトルのキャップが固くて開かない","votes":45,"status":"対応中"},
+        {"id":3,"text":"調味料のボトルが重くて傾けられない","votes":22,"status":"検討中"}
+      ]
+    },
+    {
+      "id": "communication", "label": "コミュニケーション", "emoji": "💬", "color": "#0D9488",
+      "items": [
+        {"id":4,"text":"声が出にくくて電話が難しい","votes":38,"status":"対応中"},
+        {"id":5,"text":"文字を書くのが辛い","votes":27,"status":"検討中"},
+        {"id":6,"text":"タブレットを寝た状態で使いにくい","votes":33,"status":"解決済み"}
+      ]
+    },
+    {
+      "id": "outdoor", "label": "外出・移動", "emoji": "🚶", "color": "#8B5CF6",
+      "items": [
+        {"id":7,"text":"傘をさしながら荷物が持てない","votes":29,"status":"検討中"},
+        {"id":8,"text":"公共交通機関のボタンが押しにくい","votes":41,"status":"検討中"},
+        {"id":9,"text":"雨の日に車椅子で移動が大変","votes":18,"status":"対応中"}
+      ]
+    },
+    {
+      "id": "digital", "label": "デジタル機器", "emoji": "📱", "color": "#FFD23F",
+      "items": [
+        {"id":10,"text":"スマホの画面が小さくて操作しにくい","votes":52,"status":"検討中"},
+        {"id":11,"text":"マウスが使いにくい","votes":35,"status":"対応中"},
+        {"id":12,"text":"キーボード入力が難しい","votes":44,"status":"対応中"}
+      ]
+    }
+  ]
+}
